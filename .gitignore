@@ -1,0 +1,15 @@
+car_env/
+raw_videos/
+raw_frames/
+runs/
+dataset/
+clean_data/
+labels/
+__pycache__/
+*.pt
+*.cache
+*.jpg
+*.png
+*.mp4
+*.avi
+*.ipynb
